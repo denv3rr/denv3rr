@@ -1,38 +1,9 @@
-## Currently Studying
-
-Computer Organization & Machine Language
-
-## Languages, Tools, Systems
-
-- C++
-- Go
-- Python
-- JavaScript
-- SQL
-
-<br>
-
-- Git / GitHub
-- PostgreSQL / PostGIS
-- Docker
-- Node.js
-- CMake
-- Windows / PowerShell
-
 ## Interests / Researching
 
 systems engineering · backend infrastructure · distributed systems
 security · finance · defense technology · industrial software · simulation
-geospatial systems · aerospace · data infrastructure
-
-## URLs
-
-### Site
-https://seperet.com
-
-### Gaming Channel
-https://youtube.com/@seperet
-
+geospatial systems · aerospace
+<br>
 <!-- LOGO -------------------------------------------------------------------->
 <div align="center">
   <a href="https://seperet.com">
